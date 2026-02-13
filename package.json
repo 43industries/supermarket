@@ -1,0 +1,31 @@
+{
+  "name": "supermarket-management-system",
+  "version": "1.0.0",
+  "description": "A complete supermarket management system with POS, inventory, customer management, and reporting features",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "serve": "npx serve ."
+  },
+  "keywords": [
+    "supermarket",
+    "pos",
+    "inventory",
+    "management",
+    "react"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6"
+  },
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}
+

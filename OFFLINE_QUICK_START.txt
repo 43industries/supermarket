@@ -1,0 +1,44 @@
+╔══════════════════════════════════════════════════════════╗
+║     OFFLINE SETUP - QUICK REFERENCE                       ║
+╚══════════════════════════════════════════════════════════╝
+
+COMPUTER 1 (SERVER) - Needs Setup:
+───────────────────────────────────────────────────────────
+1. Install Node.js (from USB/offline installer)
+2. Copy project files
+3. Copy node_modules folder (pre-downloaded)
+4. Start: node server.js
+5. Note IP address shown
+
+COMPUTER 2 (CLIENT) - No Setup Needed!
+───────────────────────────────────────────────────────────
+1. Connect to same WiFi/LAN
+2. Open browser
+3. Go to: http://[COMPUTER-1-IP]:3000/app.html
+4. Login: admin / admin123
+5. Done! ✅
+
+═══════════════════════════════════════════════════════════
+
+PREPARATION (On Computer WITH Internet):
+───────────────────────────────────────────────────────────
+1. Download Node.js installer → Save to USB
+2. Copy project folder → Save to USB
+3. Run: npm install (in project folder)
+4. Copy node_modules folder → Save to USB
+
+Then transfer everything to offline computers via USB.
+
+═══════════════════════════════════════════════════════════
+
+NETWORK (No Internet Needed):
+───────────────────────────────────────────────────────────
+✅ Both computers on same WiFi/LAN
+✅ Router doesn't need internet
+✅ Local network only
+✅ Works completely offline!
+
+═══════════════════════════════════════════════════════════
+
+For detailed instructions, see: OFFLINE_COMPUTER_SETUP.md
+
